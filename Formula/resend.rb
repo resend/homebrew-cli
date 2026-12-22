@@ -4,21 +4,21 @@ class Resend < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/resend/resend-cli/releases/download/v2.34.1/resend-darwin-arm64.tar.gz"
-      sha256 "e26a2a7719a10fec9a903f257743b7e8e321c1fd1ff43a66521afb203c924aa9"
+      url "https://github.com/resend/resend-cli/releases/download/v2.36.0/resend-darwin-arm64.tar.gz"
+      sha256 "32b3ec5f96de252f3269299cf4e8cd2140f685ff21ab58e28ec24ecad6fcfd73"
     else
-      url "https://github.com/resend/resend-cli/releases/download/v2.34.1/resend-darwin-x64.tar.gz"
-      sha256 "5abc69936b2d71770cb7e1135156d91661a6a8c132ab4f807b9021acfc57d3fc"
+      url "https://github.com/resend/resend-cli/releases/download/v2.36.0/resend-darwin-x64.tar.gz"
+      sha256 "f26eceecd754289802be0a3d9647d20d877545fde0d1edac0339dbc03302bb93"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/resend/resend-cli/releases/download/v2.34.1/resend-linux-arm64.tar.gz"
-      sha256 "b403fa5af0139591a43b503c2eff9c4bad4aa1c858e0cde3ac992befff490584"
+      url "https://github.com/resend/resend-cli/releases/download/v2.36.0/resend-linux-arm64.tar.gz"
+      sha256 "6c05df4d04022068384ace276314fa86798442f64d516135b46eb3b256ebe03d"
     else
-      url "https://github.com/resend/resend-cli/releases/download/v2.34.1/resend-linux-x64.tar.gz"
-      sha256 "07a2e6738e58d22ad3344858cc30165fdea3768ecdb21334041d2932efe206df"
+      url "https://github.com/resend/resend-cli/releases/download/v2.36.0/resend-linux-x64.tar.gz"
+      sha256 "02a43ac7bf6d8cda2d99be67276112a8ea0fce9a145b41c81a6ee50b46d40b5d"
     end
   end
 
